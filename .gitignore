@@ -1,0 +1,32 @@
+# Dependências e builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.turbo/
+cache/
+
+# Vídeos originais, mídias brutas e renderizações (preservados localmente, não versionados)
+originais/*
+!originais/.gitkeep
+entregas/*
+!entregas/.gitkeep
+assets/*.mp4
+assets/*.mov
+assets/*.mkv
+assets/*.wav
+projeto/out/
+projeto/public/*.mp4
+projeto/public/*.mov
+projeto/public/*.mkv
+projeto/public/*.wav
+
+# Segredos, logs e arquivos temporários
+.env
+.env.*
+**/.env
+**/.env.*
+*.log
+**/*.log
+.DS_Store
+Thumbs.db

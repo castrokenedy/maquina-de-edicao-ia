@@ -1,0 +1,526 @@
+{
+ "missao": "001",
+ "versao": "mapa completo (somente planejamento; nada renderizado)",
+ "base": "V01 r2",
+ "fonte": {
+  "arquivo": "C:/Users/kennedy/edicao/originais/snapinsta-1796752336234.mp4",
+  "sha256": "8014064f5be14e4e72bda83235e36a989bf232edbb8a3d6275f57460f224f354",
+  "sha256_confere_com_timeline_amostra": true,
+  "largura": 720,
+  "altura": 1280,
+  "fps": 30,
+  "frames": 2360,
+  "duracao_video_s": 78.667,
+  "duracao_audio_s": 78.784
+ },
+ "unidade": "segundos (frame = s*30)",
+ "preservar": {
+  "voz": true,
+  "duracao_original": true,
+  "amostra_aprovada": {
+   "inicio": 33.6,
+   "fim": 41.6,
+   "frame_inicio": 1008,
+   "frame_fim_exclusivo": 1248,
+   "nota": "inalterada"
+  },
+  "V01_r2": true
+ },
+ "legendas_queimadas": {
+  "presente": true,
+  "faixa_y_em_1080x1920": [
+   1270,
+   1440
+  ],
+  "cobertura": "obrigatoria em todo o video (0 a 78,67 s) enquanto nao houver gravacao sem legenda; nova legenda deve cobrir a faixa inteira"
+ },
+ "cenas_do_original": [
+  {
+   "inicio": 0.0,
+   "fim": 4.8,
+   "tipo": "A",
+   "descricao": "apresentador no corredor"
+  },
+  {
+   "inicio": 4.8,
+   "fim": 5.2,
+   "tipo": "transicao",
+   "descricao": "fusão"
+  },
+  {
+   "inicio": 5.2,
+   "fim": 10.8,
+   "tipo": "B",
+   "descricao": "centro cirúrgico: microscópio (close)"
+  },
+  {
+   "inicio": 10.8,
+   "fim": 16.4,
+   "tipo": "B",
+   "descricao": "centro cirúrgico: equipe operando"
+  },
+  {
+   "inicio": 16.4,
+   "fim": 16.7,
+   "tipo": "transicao",
+   "descricao": "fusão"
+  },
+  {
+   "inicio": 16.7,
+   "fim": 78.67,
+   "tipo": "A",
+   "descricao": "apresentador no corredor, plano contínuo"
+  }
+ ],
+ "trechos": [
+  {
+   "nome": "gancho",
+   "inicio": 0.0,
+   "fim": 11.0,
+   "nota": "Pergunta + 'o congresso mais transformador em 15 anos' + 'muda tudo na retina'"
+  },
+  {
+   "nome": "desenvolvimento-1: do anti-VEGF às terapias intracelulares",
+   "inicio": 11.0,
+   "fim": 30.8,
+   "nota": ""
+  },
+  {
+   "nome": "desenvolvimento-2: terapia gênica",
+   "inicio": 30.8,
+   "fim": 56.2,
+   "nota": ""
+  },
+  {
+   "nome": "desenvolvimento-3: terapia celular e chip retiniano",
+   "inicio": 56.2,
+   "fim": 71.9,
+   "nota": ""
+  },
+  {
+   "nome": "conclusao",
+   "inicio": 71.9,
+   "fim": 78.78,
+   "nota": "'em breve vai ser tudo diferente' (sem CTA)"
+  }
+ ],
+ "falas": [
+  {
+   "id": "F01",
+   "inicio": 0.0,
+   "fim": 3.64,
+   "frame_inicio": 0,
+   "frame_fim": 109,
+   "texto": "Doutor Biccas, conta pra gente as novidades que você viu no congresso.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F02",
+   "inicio": 4.04,
+   "fim": 7.84,
+   "frame_inicio": 121,
+   "frame_fim": 235,
+   "texto": "O congresso da ARVO foi o congresso mais transformador nos últimos 15 anos.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F03",
+   "inicio": 8.48,
+   "fim": 11.0,
+   "frame_inicio": 254,
+   "frame_fim": 330,
+   "texto": "Nos próximos dois anos, muda tudo na retina, tudo.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F04",
+   "inicio": 11.44,
+   "fim": 16.8,
+   "frame_inicio": 343,
+   "frame_fim": 504,
+   "texto": "Então, a gente passa de terapias com anti-VEGF, que estão já há bastante tempo",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F05",
+   "inicio": 17.48,
+   "fim": 20.38,
+   "frame_inicio": 524,
+   "frame_fim": 611,
+   "texto": "no nosso armamentário, passamos para terapias intracelulares,",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F06",
+   "inicio": 20.58,
+   "fim": 27.02,
+   "frame_inicio": 617,
+   "frame_fim": 811,
+   "texto": "como inibidores da tirosina quinase, o Axpaxli, por exemplo, o vorolanibe, o axitinibe.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F07",
+   "inicio": 27.02,
+   "fim": 30.44,
+   "frame_inicio": 811,
+   "frame_fim": 913,
+   "texto": "Enfim, estamos já fazendo esses ensaios clínicos aqui no Espírito Santo.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F08",
+   "inicio": 31.14,
+   "fim": 35.3,
+   "frame_inicio": 934,
+   "frame_fim": 1059,
+   "texto": "Passamos a ter também a terapia gênica, a terapia gênica transformadora",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F09",
+   "inicio": 35.3,
+   "fim": 41.38,
+   "frame_inicio": 1059,
+   "frame_fim": 1241,
+   "texto": "e biofábricas, que a gente consegue transformar no olho e produz o seu próprio remédio.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F10",
+   "inicio": 41.96,
+   "fim": 45.26,
+   "frame_inicio": 1259,
+   "frame_fim": 1358,
+   "texto": "Iniciamos mês que vem em São Paulo, o nosso centro de estudos lá,",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F11",
+   "inicio": 45.66,
+   "fim": 49.84,
+   "frame_inicio": 1370,
+   "frame_fim": 1495,
+   "texto": "a primeira terapia gênica para doenças vasculares da retina, a 4DMT.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F12",
+   "inicio": 50.42,
+   "fim": 55.82,
+   "frame_inicio": 1513,
+   "frame_fim": 1675,
+   "texto": "Também teremos terapias gênicas, muito em breve, para doenças hereditárias da retina.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F13",
+   "inicio": 56.76,
+   "fim": 59.76,
+   "frame_inicio": 1703,
+   "frame_fim": 1793,
+   "texto": "Levamos nosso primeiro paciente para os Estados Unidos para terapia celular com",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F14",
+   "inicio": 59.76,
+   "fim": 64.56,
+   "frame_inicio": 1793,
+   "frame_fim": 1937,
+   "texto": "[Excelto?] na Califórnia. É outro ponto que está vindo muito forte, e até o final do ano teremos",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": true
+  },
+  {
+   "id": "F15",
+   "inicio": 64.56,
+   "fim": 70.28,
+   "frame_inicio": 1937,
+   "frame_fim": 2108,
+   "texto": "aqui no Brasil o chip retiniano Prima, que é o chip eletrovoltaico, para fazer com que a pessoa sem a",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": false
+  },
+  {
+   "id": "F16",
+   "inicio": 70.28,
+   "fim": 77.52,
+   "frame_inicio": 2108,
+   "frame_fim": 2326,
+   "texto": "visão central [ter?] um retorno. Então, realmente, a ARVO transformadora: em breve vai ser tudo diferente.",
+   "manter": true,
+   "legenda_queimada_a_cobrir": true,
+   "incerto": true
+  }
+ ],
+ "palavras_destaque": [
+  {
+   "inicio": 0.56,
+   "texto": "Biccas"
+  },
+  {
+   "inicio": 5.06,
+   "texto": "ARVO"
+  },
+  {
+   "inicio": 6.18,
+   "texto": "transformador"
+  },
+  {
+   "inicio": 9.4,
+   "texto": "muda tudo"
+  },
+  {
+   "inicio": 10.02,
+   "texto": "retina"
+  },
+  {
+   "inicio": 13.68,
+   "texto": "anti-VEGF"
+  },
+  {
+   "inicio": 19.08,
+   "texto": "terapias intracelulares"
+  },
+  {
+   "inicio": 21.24,
+   "texto": "tirosina quinase"
+  },
+  {
+   "inicio": 22.92,
+   "texto": "Axpaxli"
+  },
+  {
+   "inicio": 25.32,
+   "texto": "vorolanibe"
+  },
+  {
+   "inicio": 26.34,
+   "texto": "axitinibe"
+  },
+  {
+   "inicio": 28.36,
+   "texto": "ensaios clínicos"
+  },
+  {
+   "inicio": 29.66,
+   "texto": "Espírito Santo"
+  },
+  {
+   "inicio": 32.3,
+   "texto": "terapia gênica"
+  },
+  {
+   "inicio": 36.2,
+   "texto": "biofábricas"
+  },
+  {
+   "inicio": 40.64,
+   "texto": "próprio remédio"
+  },
+  {
+   "inicio": 42.98,
+   "texto": "São Paulo"
+  },
+  {
+   "inicio": 48.98,
+   "texto": "4DMT"
+  },
+  {
+   "inicio": 54.5,
+   "texto": "doenças hereditárias"
+  },
+  {
+   "inicio": 58.86,
+   "texto": "terapia celular"
+  },
+  {
+   "inicio": 65.44,
+   "texto": "chip retiniano Prima"
+  },
+  {
+   "inicio": 70.28,
+   "texto": "visão central"
+  },
+  {
+   "inicio": 76.94,
+   "texto": "tudo diferente"
+  }
+ ],
+ "pontos_de_corte": [
+  {
+   "inicio": 3.64,
+   "fim": 4.04,
+   "duracao_s": 0.4,
+   "tipo": "pausa entre falas",
+   "uso": "candidato; cortar so se a duracao total for liberada. Por padrao manter duracao original"
+  },
+  {
+   "inicio": 7.84,
+   "fim": 8.48,
+   "duracao_s": 0.64,
+   "tipo": "pausa entre falas",
+   "uso": "candidato; cortar so se a duracao total for liberada. Por padrao manter duracao original"
+  },
+  {
+   "inicio": 11.0,
+   "fim": 11.44,
+   "duracao_s": 0.44,
+   "tipo": "pausa entre falas",
+   "uso": "candidato; cortar so se a duracao total for liberada. Por padrao manter duracao original"
+  },
+  {
+   "inicio": 16.8,
+   "fim": 17.48,
+   "duracao_s": 0.68,
+   "tipo": "pausa entre falas",
+   "uso": "candidato; cortar so se a duracao total for liberada. Por padrao manter duracao original"
+  },
+  {
+   "inicio": 30.44,
+   "fim": 31.14,
+   "duracao_s": 0.7,
+   "tipo": "pausa entre falas",
+   "uso": "candidato; cortar so se a duracao total for liberada. Por padrao manter duracao original"
+  },
+  {
+   "inicio": 41.38,
+   "fim": 41.96,
+   "duracao_s": 0.58,
+   "tipo": "pausa entre falas",
+   "uso": "candidato; cortar so se a duracao total for liberada. Por padrao manter duracao original"
+  },
+  {
+   "inicio": 55.82,
+   "fim": 56.76,
+   "duracao_s": 0.94,
+   "tipo": "pausa entre falas",
+   "uso": "candidato; cortar so se a duracao total for liberada. Por padrao manter duracao original"
+  },
+  {
+   "inicio": 77.52,
+   "fim": 78.78,
+   "duracao_s": 1.26,
+   "tipo": "pausa entre falas",
+   "uso": "candidato; cortar so se a duracao total for liberada. Por padrao manter duracao original"
+  }
+ ],
+ "trecho_aprovado_nao_mexer": [
+  33.6,
+  41.6
+ ],
+ "trechos_a_cobrir_com_motion_opcional": [
+  {
+   "inicio": 16.7,
+   "fim": 31.14,
+   "sugestao": "lista dos 3 inibidores (Axpaxli, vorolanibe, axitinibe) como texto; nomes pendentes de revisao medica"
+  },
+  {
+   "inicio": 41.96,
+   "fim": 56.0,
+   "sugestao": "4DMT e doencas hereditarias; marcar como pendente (datas)"
+  },
+  {
+   "inicio": 56.76,
+   "fim": 77.52,
+   "sugestao": "terapia celular e chip Prima; termo Excelto? e eletrovoltaico? pendentes"
+  }
+ ],
+ "lacunas_pendentes": [
+  {
+   "item": "datas",
+   "status": "pendente",
+   "nota": "\"mes que vem\" (41,96 s) e \"ate o final do ano\" (59,76 a 64,56 s): data da gravacao desconhecida"
+  },
+  {
+   "item": "termos medicos",
+   "status": "pendente",
+   "nota": "Axpaxli, vorolanibe, axitinibe, 4DMT, \"Excelto?\" (~60 s), \"chip eletrovoltaico\" (talvez fotovoltaico), \"[ter?]\" (~70 s)"
+  },
+  {
+   "item": "gravacao sem legenda",
+   "status": "pendente",
+   "nota": "sem ela, cobrir a faixa queimada"
+  },
+  {
+   "item": "autorizacoes",
+   "status": "pendente",
+   "nota": "equipe no centro cirurgico (5,2 a 16,4 s) e paciente citado (56,76 s); publicidade medica"
+  },
+  {
+   "item": "origem e direitos do video",
+   "status": "pendente"
+  },
+  {
+   "item": "conferencia de ouvido da transcricao",
+   "status": "pendente"
+  },
+  {
+   "item": "licenca do Remotion",
+   "status": "pendente"
+  },
+  {
+   "item": "grafia e registros do nome",
+   "status": "pendente",
+   "nota": "confirmar grafia e registros, se forem usados na tela"
+  },
+  {
+   "item": "autorização para uso do nome em publicidade médica (CFM)",
+   "status": "pendente"
+  }
+ ],
+ "audio": {
+  "lufs_integrado": -15.92,
+  "pico_real_dbtp": -1.02,
+  "volume": 1
+ },
+ "regras": "sem render, sem export, sem publicar; custo extra R$ 0; aguardar aprovacao",
+ "cta": {
+  "status": "nao aplicavel (video informativo)",
+  "decisao": "Kennedy",
+  "nota": "nao inventar chamada para acao nem oferta; ausencia de CTA nao e perda"
+ },
+ "apresentador": {
+  "nome_na_tela": "Dr. Laurentino Biccas",
+  "tema": "inovações na área oftalmológica",
+  "informado_por": "Kennedy",
+  "nao_incluir": "título, especialidade além de oftalmologia, CRM, instituição, credenciais"
+ },
+ "textos_de_tela": [
+  {
+   "id": "T01",
+   "texto": "Dr. Laurentino Biccas",
+   "uso": "tarja de nome (início, ~0 a 4 s)",
+   "pendente": "confirmar grafia e registros, se forem usados na tela"
+  }
+ ]
+}

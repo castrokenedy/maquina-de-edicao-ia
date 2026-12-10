@@ -1,0 +1,17 @@
+projeto_versao,inicio_fim,problema,mudanca_desejada,o_que_preservar,status
+Missao001-material,00:00-01:18,Video ja tem legenda gravada e esta em 720x1280,Obter gravacao bruta sem legendas,Original atual intacto,aberto
+Missao001-material,00:00-00:01,"Legenda escreve Bicas","Escrever Biccas",Fala e voz,aberto
+Missao001-material,00:14-00:15,"Legenda escreve anti VGF","Escrever anti-VEGF",Fala e voz,aberto
+Missao001-material,00:23-00:25,"Legenda escreve axpax ali","Confirmar Axpaxli",Fala e voz,confirmar
+Missao001-material,00:36-00:37,"Legenda escreve biofericas","Confirmar biofabricas",Fala e voz,confirmar
+Missao001-material,00:49-00:50,"Legenda escreve 4 DMT","Confirmar 4DMT",Fala e voz,confirmar
+Missao001-material,01:08-01:09,"Legenda escreve eletro voltaico","Confirmar fotovoltaico",Fala e voz,confirmar
+Missao001-material,01:11-01:12,"Texto Retorne a vis... pode soar como promessa","Medico define o texto",Fala e voz,confirmar
+Missao001-V02,00:01.77-00:02.00,"Duas tarjas desencontradas na reducao (degraus)","Uma so tarja visivel nos quadros 51-63","Legenda antiga escondida",verificar-faixa-transicao
+Missao001-V02,00:02.07-00:08.00,"Faixa vazia no pe da moldura","Enquadrar a janela so com o video acima de y=1270","Tamanho e posicao da moldura",resolvido-r2
+Missao001-V02,00:01.73-00:01.93,"Titulo sobre o video que encolhe","Titulo termina de sair em q51","Entrada e sincronia do titulo",resolvido-r2
+Missao001-V02,00:02.60-00:04.77,"Rotulo de ilustracao sem desenho","Rotulo entra com o olho em q143","Texto do rotulo",resolvido-r2
+Missao001-V02,00:02.60-00:08.00,"BIOFABRICAS 44px e rotulo 32px","Palavra >=84px e rotulo >=44px","Ambar so nessa palavra",resolvido-r2
+Missao001-V02,00:01.70-00:08.00,"Linhas de retina somem no fundo azul","Linhas discretas atras da moldura","Rosto e textos limpos",resolvido-r2
+Missao001-V01-V02,00:05.33-00:06.33,"Legenda no olho e termina em e solto","Mover quebra de produz para antes de e","Tempos das palavras",V02 resolvido; V01 aberto
+Missao001-V01-V02,00:00.00-00:08.00,"Cor yuvj420p/bt470bg","Renderizar yuv420p e bt709","Resolucao fps audio",V02 resolvido; V01 aberto
